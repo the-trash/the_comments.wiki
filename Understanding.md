@@ -1,0 +1,13 @@
+* [My hopes about comments system](#my-hopes-about-comments-system)
+* [What's wrong with other gems?](#whats-wrong-with-other-gems)
+* [Comments, User#comments & ComComs](#comments-posted-comments-comcoms)
+* [Denormalization and Recent comments](#denormalization)
+* [Recent comments building](#recent-comments-building)
+* [AntiSpam system](#antispam-system)
+* [Customization](#customization)
+* [User methods](#user-methods)
+* [Commentable methods](#commentable-methods)
+* [Online Support](#online-support)
+* [About author](#about-author)
+* [What about specs?](#what-about-specs)
+
