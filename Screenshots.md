@@ -1,6 +1,7 @@
 **click to zoom**
 
-
+ click doesn't work and images can not be great views...
+maybe, if i'm able to do it, i'll be better.
 
 <table>
 
