@@ -1,0 +1,5 @@
+* [Screenshots](https://github.com/the-teacher/the_comments/wiki/Screenshots)
+* [Understanding](https://github.com/the-teacher/the_comments/wiki/Understanding)
+* [Installation](https://github.com/the-teacher/the_comments/wiki/Installation)
+* [User Model API](https://github.com/the-teacher/the_comments/wiki/User-Model-API)
+* [Customization](https://github.com/the-teacher/the_comments/wiki/Customization)
