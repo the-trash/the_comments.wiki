@@ -1,4 +1,4 @@
-* [ADVANCED INSTALLATION](https://github.com/the-teacher/the_comments/wiki/Screenshots)
+* [ADVANCED INSTALLATION](https://github.com/the-teacher/the_comments/blob/master/docs/advanced_installation.md)
 * [ADMIN UI INSTALLATION](https://github.com/the-teacher/the_comments/wiki/Screenshots)
 
 #### API
